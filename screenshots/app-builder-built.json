@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Lumen",
+      "hasCanvas": false,
+      "bodyTextLen": 632,
+      "bodyTextHash": "130d2996f38a2797e1d221a2c69f7f8e14455a8a079e906b056699cbe47eec51",
+      "bodyTextPrefix": "Lumen Imagine studio Imagine Darkroom Archive IMAGINE Describe a",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Lumen",
+      "hasCanvas": false,
+      "bodyTextLen": 617,
+      "bodyTextHash": "5449da7177cac30c23d7862938b98606ef8a13a446d2a1e8e4f8f704d4d65391",
+      "bodyTextPrefix": "Lumen Imagine Darkroom Archive IMAGINE Describe an image. Same m",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
